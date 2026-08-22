@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\ConsoleApp\\ConsoleApp.csproj",
+      "projectUniqueName": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\dotnet-getting-started\\ConsoleApp\\ConsoleApp.csproj",
       "projectName": "ConsoleApp",
-      "projectPath": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\ConsoleApp\\ConsoleApp.csproj",
+      "projectPath": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\dotnet-getting-started\\ConsoleApp\\ConsoleApp.csproj",
       "packagesPath": "C:\\Users\\tibbb\\.nuget\\packages\\",
-      "outputPath": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\ConsoleApp\\obj\\",
+      "outputPath": "D:\\Cuccok P. Cuccok\\Coding Projects\\dotnet-microsoft-learntocode\\dotnet-getting-started\\ConsoleApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
